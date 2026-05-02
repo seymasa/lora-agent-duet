@@ -1,6 +1,12 @@
 .env
 .venv/
+.venv314/
 venv/
+
+# Log files
+*.log
+app_stdout.log
+app_stderr.log
 ENV/
 env.bak/
 venv.bak/

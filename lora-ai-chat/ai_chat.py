@@ -26,8 +26,8 @@ from dotenv import load_dotenv
 load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
 
 # --- Ayarlar ---
-ISTANBUL_PORT = "/dev/cu.usbserial-1230"
-IZMIR_PORT = "/dev/cu.usbserial-1220"
+ISTANBUL_PORT = os.getenv("ISTANBUL_PORT", "COM3")
+IZMIR_PORT = os.getenv("IZMIR_PORT", "COM5")
 BAUD_RATE = 9600
 
 # --- Azure OpenAI ---
